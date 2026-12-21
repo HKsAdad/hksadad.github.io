@@ -11,3 +11,6 @@
 ! China
 175.45.24.75 gs-loc-cn.apple.com bluedot.is.autonavi.com.gds.alibabadns.com
 0.0.0.0 gsp10-ssl-cn.ls.apple.com
+
+! Test
+||rewritetest.org^$dnsrewrite=NOERROR;CNAME;bluedot.is.autonavi.com.gds.alibabadns.com
