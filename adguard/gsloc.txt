@@ -1,6 +1,6 @@
 !
 ! Title: Apple Location Service Assistant (iOS <= 27b5)
-! Version: 1.0.4.261221f
+! Version: 1.0.4.261221g
 !
 
 ! Global
@@ -12,6 +12,10 @@
 ! 175.45.24.75 gs-loc-cn.apple.com bluedot.is.autonavi.com.gds.alibabadns.com
 ! 0.0.0.0 gsp10-ssl-cn.ls.apple.com
 
-! China v2
+! China v2 (261221)
+!   v1 no longer works, v2 flow below:
+!     locationd > gs-loc-cn.apple.com > resp=CNAME;bluedot.is.autonavi.com.gds.alibabadns.com
+!     bluedot.is.autonavi.com.gds.alibabadns.com > resp=A;[59.82.17.33/140.205.31.96] (As of 261221)
+
 bluedot.is.autonavi.com.gds.alibabadns.com^$important,dnsrewrite=175.45.24.75
 gs-loc-cn.apple.com^$dnsrewrite=NOERROR;CNAME;bluedot.is.autonavi.com.gds.alibabadns.com$dnsrewrite=175.45.24.75
