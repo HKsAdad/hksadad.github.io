@@ -1,10 +1,10 @@
 !
 ! Title: Personal Domains filter
-! Version: 1.0.6.261107a
+! Version: 1.0.7.261226a
 !
 
-! Commented=261105
-!||*$dnstype=https|ptr
+! COMMENT=261105 UNCOMMENT=261226
+||*$dnstype=https|ptr
 
 ||provisioning.googleapis.com^$important
 ||firebaselogging-pa.googleapis.com^$important
