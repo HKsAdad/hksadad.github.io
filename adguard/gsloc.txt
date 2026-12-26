@@ -1,6 +1,6 @@
 !
-! Title: Apple Location Service Assistant (iOS <= 27b5)
-! Version: 1.0.4.261221g
+! Title: Apple Location Service Assistant (iOS <= 27.3)
+! Version: 1.0.4.261226a
 !
 
 ! Global
