@@ -1,6 +1,6 @@
 !
 ! Title: Personal Domains filter
-! Version: 1.0.7.261226a
+! Version: 1.0.7.261226b
 !
 
 ! COMMENT=261105 UNCOMMENT=261226
@@ -21,6 +21,9 @@
 ||tp2.beap.gemini.yahoo.com^$important
 ||adv.lihkg.com^$important
 ||www.axismedia.com.hk^$important
+
+! NEW=261226 HangSeng Bank Mobile App
+||online-metrix.net^$important
 
 ||analytics.nianticlabs.com^$important
 ||analytics.nianticspatial.com^$important
