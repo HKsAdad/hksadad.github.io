@@ -1,7 +1,7 @@
 !
 ! Title: iOS update check blocker
 ! Description: Block updates for iOS version (including Trust Asset in CoreTrust)
-! Version: 1.0.2.261108b
+! Version: 1.0.2.261228a
 !
 
 ! 261107
@@ -10,3 +10,6 @@
 
 ! Trust Asset update (1013 is the latest version without cert-pinning for gs-loc(-cn).apple.com)
 175.45.24.75 mesu.apple.com gdmf.apple.com gdmf-ados.apple.com valid.apple.com
+
+! NEW=261228
+175.45.24.75 gdmf.v.aaplimg.com
